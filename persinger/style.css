@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Rye&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root { 
+  --primary-color: #1E3326;
+  --secondary-color: #5C6B73;
+  --accent1-color: #E28D38;
+  --accent2-color: #4A3525;
+}
+
+#logo img {
+    width: 100px;
+    height: auto;
+}
+
+.visual-evidence .hero {
+    text-align: center;
+    padding: 2rem;
+}
+
+header {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        background-color: white;
+        color: white;
+        padding: 15px;
+        align-items: center;
+    }
+
+header nav a {
+    color: #1E3326;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-size: 15px;
+}
+
+#hero img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
