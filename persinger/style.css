@@ -15,6 +15,7 @@ body{
 
 h1,h2{
     font-family: 'Rye', serif;
+    text-align: center;
 }
 
 header{
@@ -22,17 +23,19 @@ header{
     grid-template-columns: 150px 1fr;
     padding: 15px;
     align-items: center;
+    background-color: #1E3326;
 }
 #logo img{
-    width: 70px;
+    width: 80px;
     height:auto;
 }
 nav{
     display: flex;
     gap: 20px;
+    justify-content: space-evenly;
 }
 nav a{
-    color:#1E3326;
+    color:white;
     text-decoration: none;
     font-size: 15px;
     font-weight: bold;
@@ -46,18 +49,24 @@ nav a:hover{
     padding: 30px;
     text-align: left;
 }
+
 .intro-first img {
     width: 100%;
     height: auto;
-    object-fit: cover;
+}
+
+.introduction{
+    padding: 30px;
+    line-height: 1.5;
 }
 
 .intro-middle {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 2fr 2fr;
     gap: 30px;
     padding: 30px;
     align-items: center;
+    line-height: 1.5;
 }
 
 .intro-middle img {
@@ -68,14 +77,7 @@ nav a:hover{
 .intro-last {
     padding: 30px;
     text-align: left;
-}
-
-.intro-first p,
-.intro-middle p,
-.intro-last p {
-    font-size: 17px;
-    line-height: 1.6;
-    color: #1E3326;
+    line-height: 1.5;
 }
 
 footer {
@@ -95,4 +97,109 @@ footer nav a {
 
 footer p {
     font-size: 14px;
+}
+
+.visual-evidence, 
+.evidence-card{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    width: auto;
+    margin: auto;
+    padding: 50px;
+    align-items: center;
+}
+
+.visual-evidence img,
+.evidence-card img{
+    display: grid;
+    grid-column: 1;
+    grid-row: 1/4;
+    width: 100%;
+    height: auto;
+}
+
+.visual-evidence h2,
+.evidence-card h2{
+    grid-column: 2;
+    text-align: left;
+    margin: 0;
+}
+
+.visual-evidence p,
+.evidence-card p{
+    grid-column: 2;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.files-text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.files-text p {
+    margin: 0;
+    line-height: 1.6;
+    font-size: 16px;
+    text-align: left;
+}
+
+@media screen and (max-width: 700px) {
+    .sasquatch-files {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .sasquatch-files img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+.media-bunker {
+    padding: 30px;
+    text-align: center;
+}
+
+.media-bunker section {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.media-bunker iframe {
+    width: 100%;
+    max-width: 700px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: none;
+}
+
+.media-bunker p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+.media-bunker a {
+    color: #1E3326;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.media-bunker a:hover {
+    color: #E28D38;
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 700px) {
+    .media-bunker {
+        padding: 20px;
+    }
+
+    .media-bunker iframe {
+        width: 100%;
+    }
 }
